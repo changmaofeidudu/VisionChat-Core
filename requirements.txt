@@ -1,0 +1,6 @@
+numpy>=2,<3
+opencv-python>=4.10,<6
+Pillow>=12.1,<14
+rapidocr>=3.10,<4
+onnxruntime>=1.20,<2
+windows-capture>=2,<3; sys_platform == "win32"

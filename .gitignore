@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+.env.*
+.visionchat/
+config/
+runtime-data/
+*.log
+*.db
+*.db-*
+*.sqlite*
+.DS_Store
+Thumbs.db

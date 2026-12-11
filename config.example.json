@@ -1,0 +1,23 @@
+{
+  "debounce_seconds": 6,
+  "max_auto_replies_per_session": 3,
+  "enable_sound_alert": false,
+  "enable_topmost_popup": false,
+  "reception_mode": "whitelist",
+  "whitelist_contacts": [],
+  "blocked_contacts": [],
+  "yield_to_user": true,
+  "auto_clear_draft": false,
+  "night_mode": {"enabled": false},
+  "models": {
+    "enabled": false,
+    "base_url": "https://llm.example.invalid/v1",
+    "model": "text-model",
+    "api_key": "",
+    "vision_enabled": false,
+    "vision_base_url": "",
+    "vision_model": "vision-model",
+    "vision_api_key": "",
+    "system_prompt": "你是桌面会话助手。依据规则简洁回答，遇到退款、投诉或信息不足时输出 [NEED_HUMAN]。"
+  }
+}
